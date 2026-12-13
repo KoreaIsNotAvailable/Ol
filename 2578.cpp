@@ -47,8 +47,8 @@ int lines(){
         }
         if(col) ans++;
         if(row) ans++;
-        if(col) ans++;
-        if(row) ans++;
+        if(rdia) ans++;
+        if(ldia) ans++;
     }
     return ans;
 }
