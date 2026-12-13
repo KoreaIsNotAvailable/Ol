@@ -15,14 +15,16 @@ int main(){
             pc[x] = j;
         }
     }
+    int ans;
     for(int i=1; i<=25; i++){
         int x;
         cin>>x;
         marked[pr[x]][pc[x]]=true;
         if(lines()>=3){
-
+            ans=x;
         }
     }
+    cout<<ans;
 
     return 0;
 }
