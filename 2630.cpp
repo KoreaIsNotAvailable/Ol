@@ -8,7 +8,7 @@ void cut(int r, int c, int size){
     int color=paper[r][c];
     bool flag=true;
     for (int i=r; i<r+size; i++){
-        for (int j=c; i<c+size; i++){
+        for (int j=c; j<c+size; j++){
             if(color!=paper[i][j]){
                 flag=false;
             }
